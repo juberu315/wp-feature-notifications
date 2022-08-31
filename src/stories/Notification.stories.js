@@ -1,5 +1,21 @@
 import React from '@wordpress/element';
+
+/** the single notification component */
 import Notice from '../scripts/components/notification';
+
+/** Backend style */
+import '../../src/stories/assets/wp-core/admin-bar.css';
+import '../../src/stories/assets/wp-core/admin-menu.css';
+import '../../src/stories/assets/wp-core/buttons.css';
+import '../../src/stories/assets/wp-core/common.css';
+import '../../src/stories/assets/wp-core/dashboard.css';
+import '../../src/stories/assets/wp-core/dashicons.css';
+import '../../src/stories/assets/wp-core/edit.css';
+import '../../src/stories/assets/wp-core/nav-menus.css';
+import '../../src/stories/assets/wp-core/normalize.css';
+import '../../src/stories/assets/wp-core/site-health.css';
+
+/** Wp-notify style */
 import '../../build/wp-notify.css';
 import '@wordpress/components/build-style/style.css';
 
